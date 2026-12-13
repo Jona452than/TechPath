@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechPath | Assessment Results</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="results-page">
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="container nav-content">
+
+            <a href="index.html" class="logo">
+                Tech<span>Path</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="assessment.html">Assessment</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html">About</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- RESULTS INTRODUCTION -->
+        <section class="container results-header">
+
+            <span class="section-label">
+                YOUR ASSESSMENT RESULTS
+            </span>
+
+            <h1>Your Career Assessment Results</h1>
+
+            <p>
+                Explore your academic profile, technical abilities,
+                computing interests and potential career directions.
+            </p>
+
+        </section>
+
+
+        <!-- AI CAREER RECOMMENDATION -->
+        <section class="container recommendation-card" id="aiRecommendation">
+
+            <div class="recommendation-content">
+
+                <span class="section-label">
+                    TECHPATH AI INSIGHTS
+                </span>
+
+                <h2 id="specializationName">
+                    Your AI Career Recommendation
+                </h2>
+
+                <p id="specializationDescription">
+                    Your recommended career path will appear here
+                    after your assessment has been processed.
+                </p>
+
+                <p id="recommendationStatus" role="status">
+                    Awaiting AI analysis...
+                </p>
+
+                <!-- PREDICTION CONFIDENCE -->
+                <div class="prediction-confidence" id="predictionConfidence">
+
+                    <h3>Prediction Confidence</h3>
+
+                    <p id="confidenceValue">
+                        Pending model prediction
+                    </p>
+
+                </div>
+
+                <!-- RECOMMENDED SKILLS -->
+                <div class="recommended-skills">
+
+                    <h3>Skills to Develop</h3>
+
+                    <ul id="recommendedSkills">
+                        <li>Skills will appear after AI analysis.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STUDENT PROFILE -->
+        <section class="container results-section">
+
+            <div class="results-section-heading">
+
+                <span class="section-label">YOUR PROFILE</span>
+
+                <h2>Your Academic &amp; Technical Profile</h2>
+
+                <p>
+                    A summary of the information you submitted
+                    during your assessment.
+                </p>
+
+            </div>
+
+            <div id="submittedProfile" class="career-grid">
+                <!-- Populated dynamically by results.js -->
+            </div>
+
+        </section>
+
+
+        <!-- MATCHING COMPUTING FIELDS -->
+        <section class="container results-section">
+
+            <div class="results-section-heading">
+
+                <span class="section-label">YOUR INTERESTS</span>
+
+                <h2>Computing Fields That Match Your Interests</h2>
+
+                <p>
+                    Explore computing areas connected to your
+                    selected interests and preferences.
+                </p>
+
+            </div>
+
+            <div id="matchingFields" class="career-grid">
+                <!-- Populated dynamically by results.js -->
+            </div>
+
+        </section>
+
+
+        <!-- WHY THIS RECOMMENDATION -->
+        <section class="container results-section">
+
+            <div class="results-section-heading">
+
+                <span class="section-label">
+                    UNDERSTANDING YOUR RESULTS
+                </span>
+
+                <h2>Why This Career Direction?</h2>
+
+                <p>
+                    Understand the factors that may influence
+                    your career recommendation.
+                </p>
+
+            </div>
+
+            <div class="explanation-card">
+
+                <p id="recommendationExplanation">
+                    Your recommendation explanation will appear here
+                    after your assessment has been processed.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CAREER RECOMMENDATIONS -->
+        <section class="container results-section">
+
+            <div class="results-section-heading">
+
+                <span class="section-label">
+                    EXPLORE YOUR OPTIONS
+                </span>
+
+                <h2>Career Paths You Can Explore</h2>
+
+                <p>
+                    Discover possible career paths related to
+                    your interests and technical abilities.
+                </p>
+
+            </div>
+
+            <div id="careerRecommendations" class="career-grid">
+                <!-- Career recommendations populated by results.js -->
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS CALL TO ACTION -->
+        <section class="container project-cta">
+
+            <div>
+
+                <span class="section-label">
+                    TAKE THE NEXT STEP
+                </span>
+
+                <h2>Build Your Skills Through Projects</h2>
+
+                <p>
+                    Explore practical computing projects that can
+                    help you develop your technical abilities.
+                </p>
+
+            </div>
+
+            <a href="projects.html" class="btn btn-primary">
+                Explore Projects
+            </a>
+
+        </section>
+
+
+        <!-- RETAKE ASSESSMENT -->
+        <section class="container results-section">
+
+            <div class="results-footer-actions">
+
+                <a href="assessment.html" class="btn btn-secondary">
+                    Retake Assessment
+                </a>
+
+                <a href="index.html" class="btn btn-secondary">
+                    Back to Home
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>
+                &copy; 2026 TechPath. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js"></script>
+    <script src="js/results.js"></script>
+
+</body>
+</html>

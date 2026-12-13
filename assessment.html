@@ -1,0 +1,977 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Assessment | TechPath</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="container nav-content">
+
+            <a href="index.html" class="logo">
+                Tech<span>Path.</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="assessment.html" class="active">Assessment</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main class="assessment-page">
+
+        <!-- INTRODUCTION -->
+        <section class="assessment-header container">
+
+            <span class="section-label">
+                DISCOVER YOUR TECH POTENTIAL
+            </span>
+
+            <h1>
+                Let's Find Your
+                <span>Tech Path.</span>
+            </h1>
+
+            <p>
+                Tell us about your academic background, technical skills,
+                projects and interests. TechPath will use your responses
+                to help identify suitable computing career paths.
+            </p>
+
+        </section>
+
+
+        <!-- ASSESSMENT FORM -->
+        <section class="assessment-container container">
+
+            <form id="assessmentForm">
+
+                <!-- SECTION 1: ACADEMIC BACKGROUND -->
+                <div class="form-section">
+
+                    <div class="form-heading">
+                        <span class="form-number">01</span>
+
+                        <div>
+                            <h2>Academic Background</h2>
+                            <p>Tell us about your current studies.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-fields">
+
+                        <div class="form-group">
+                            <label for="programme">Degree Programme</label>
+
+                            <select id="programme" name="programme" required>
+                                <option value="">Select your programme</option>
+                                <option value="information_technology">
+                                    BSc Information Technology
+                                </option>
+                                <option value="computer_science">
+                                    BSc Computer Science
+                                </option>
+                                <option value="software_engineering">
+                                    Software Engineering
+                                </option>
+                                <option value="other">
+                                    Other Computing Programme
+                                </option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="yearOfStudy">Year of Study</label>
+
+                            <select id="yearOfStudy" name="year_of_study" required>
+                                <option value="">Select your year</option>
+                                <option value="1">Year 1</option>
+                                <option value="2">Year 2</option>
+                                <option value="3">Year 3</option>
+                                <option value="4">Year 4</option>
+                            </select>
+                        </div>
+
+          <div class="form-group">
+    <label for="gpa">CGPA (Percentage)</label>
+
+    <input
+        type="number"
+        id="gpa"
+        name="gpa"
+        min="0"
+        max="100"
+        step="0.01"
+        placeholder="e.g. 78"
+        required
+    >
+    <small>Enter your CGPA as a percentage (0–100).</small>
+</div>           
+</div>
+<div class="form-group">
+    <label for="readingWritingSkills">
+        Reading and Writing Skills
+    </label>
+
+    <select
+        id="readingWritingSkills"
+        name="reading_writing_skills"
+        required
+    >
+        <option value="">Select your proficiency</option>
+        <option value="poor">Poor</option>
+        <option value="medium">Medium</option>
+        <option value="excellent">Excellent</option>
+    </select>
+</div>
+</div>
+
+                    </div>
+
+                    <div class="subsection-heading">
+                        <h3>Academic Unit Performance</h3>
+                        <p>
+                            Add relevant computing units and indicate
+                            your performance.
+                        </p>
+                    </div>
+
+                    <div id="academicUnitsContainer">
+
+                        <div class="unit-entry repeatable-entry">
+
+                            <div class="form-group">
+                                <label>Unit Name</label>
+
+                                <input
+                                    type="text"
+                                    name="academic_units"
+                                    class="unit-name"
+                                    placeholder="e.g. Database Management"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label>Performance</label>
+
+                                <select name="unit_performance"
+                                        class="unit-grade">
+                                    <option value="">Select performance</option>
+                                    <option value="excellent">Excellent</option>
+                                    <option value="good">Good</option>
+                                    <option value="average">Average</option>
+                                    <option value="needs_improvement">
+                                        Needs Improvement
+                                    </option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <button type="button"
+                            class="secondary-button"
+                            id="addUnitButton">
+                        + Add Another Unit
+                    </button>
+
+                    <p class="form-note">
+                        Only include units you have actually studied.
+                        Performance categories are self-reported.
+                    </p>
+
+                </div>
+
+              <section class="form-section">
+    <h2>ML Assessment Questions</h2>
+
+    <p>
+        Please answer the following questions honestly.
+    </p>
+
+    <div class="form-group">
+        <label>Have you developed web applications?</label>
+        <select id="didWebdev" name="did_webdev" required>
+            <option value="">Select answer</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Are you good at data analysis?</label>
+        <select id="goodAtDataAnalysis" name="good_at_data_analysis" required>
+            <option value="">Select answer</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Do you consider yourself a tech-oriented person?</label>
+        <select id="isTechPerson" name="is_tech_person" required>
+            <option value="">Select answer</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Are you a member of a non-technical society or club?</label>
+        <select id="nonTechSociety" name="non_tech_society" required>
+            <option value="">Select answer</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Are you good at coding?</label>
+        <select id="goodAtCoding" name="good_at_coding" required>
+            <option value="">Select answer</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Have you developed mobile applications?</label>
+        <select id="developedMobileApps" name="developed_mobile_apps" required>
+            <option value="">Select answer</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Do you specialize in cybersecurity?</label>
+        <select id="securitySpecialization" name="security_specialization" required>
+            <option value="">Select answer</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Have you handled large databases?</label>
+        <select id="handledLargeDatabases" name="handled_large_databases" required>
+            <option value="">Select answer</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Do you have knowledge of statistics and data science?</label>
+        <select id="knowsStatsDataScience" name="knows_stats_data_science" required>
+            <option value="">Select answer</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Have you managed an event?</label>
+        <select id="managedEvent" name="managed_event" required>
+            <option value="">Select answer</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Are you knowledgeable in machine learning?</label>
+        <select id="isMlExpert" name="is_ml_expert" required>
+            <option value="">Select answer</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Have you built a live project?</label>
+        <select id="builtLiveProject" name="built_live_project" required>
+            <option value="">Select answer</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+    </div>
+</section>  
+
+                <!-- SECTION 2: TECHNICAL SKILLS -->
+                <div class="form-section">
+
+                    <div class="form-heading">
+                        <span class="form-number">02</span>
+
+                        <div>
+                            <h2>Your Technical Skills</h2>
+                            <p>
+                                Indicate your current proficiency in
+                                different computing areas.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="subsection-heading">
+                        <h3>Programming Languages</h3>
+                    </div>
+
+                    <div class="skills-grid">
+
+                        <div class="form-group">
+                            <label for="skill_Python">Python</label>
+                            <select id="skill_Python" name="skill_python">
+                            <option value="">Select proficiency</option>
+                            <option value="Strong">Strong</option>
+                          <option value="Average">Average</option>
+                            <option value="Weak">Weak</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skill_Java">Java</label>
+                            <select id="skill_Java" name="skill_java">
+                               <option value="">Select proficiency</option>
+<option value="Strong">Strong</option>
+<option value="Average">Average</option>
+<option value="Weak">Weak</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="skill_SQL">SQL</label>
+                            <select id="skill_SQL" name="skill_sql">
+                                <option value="">Proficiency Level</option>
+                                <option value="Strong">Strong</option>
+                                <option value="Average">Average</option>
+                                <option value="Weak">Weak</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skill_C">C</label>
+                            <select id="skill_C" name="skill_c">
+                                <option value="">Proficiency Level</option>
+                                <option value="Strong">Strong</option>
+                                <option value="Average">Average</option>
+                                <option value="Weak">Weak</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skill_Cpp">C++</label>
+                            <select id="skill_Cpp" name="skill_cpp">
+                                <option value="">Proficiency Level</option>
+                                <option value="Strong">Strong</option>
+                                <option value="Average">Average</option>
+                                <option value="Weak">Weak</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skill_JavaScript">JavaScript</label>
+                            <select id="skill_JavaScript" name="skill_javascript">
+                                <option value="">Proficiency Level</option>
+                                <option value="beginner">Strong</option>
+                                <option value="intermediate">Average</option>
+                                <option value="advanced">Weak</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skill_Php">PHP</label>
+                            <select id="skill_Php" name="skill_php">
+                                <option value="">Proficiency Level</option>
+                                <option value="beginner">Strong</option>
+                                <option value="intermediate">Average</option>
+                                <option value="advanced">Weak</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="subsection-heading">
+                        <h3>Other Technical Areas</h3>
+                        <p>Indicate your experience in these areas too.</p>
+                    </div>
+
+                    <div class="skills-grid">
+
+                        <div class="form-group">
+                            <label for="skillDatabase">Database Management</label>
+                            <select id="skillDatabase" name="skill_database">
+                                <option value="">Select proficiency</option>
+                                <option value="Strong">Strong</option>
+                                <option value="Average">Average</option>
+                                <option value="Weak">Weak</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skillNetworking">Networking</label>
+                            <select id="skillNetworking" name="skill_networking">
+                                <option value="">Select proficiency</option>
+                                <option value="Strong">Strong</option>
+                                <option value="Average">Average</option>
+                                <option value="Weak">Weak</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skillCybersecurity">Cybersecurity</label>
+                            <select id="skillCybersecurity" name="skill_cybersecurity">
+                                <option value="">Select proficiency</option>
+                                <option value="Strong">Strong</option>
+                                <option value="Average">Average</option>
+                                <option value="Weak">Weak</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skillWeb">Web Development</label>
+                            <select id="skillWeb" name="skill_web_development">
+                                <option value="">Select proficiency</option>
+                                <option value="Strong">Strong</option>
+                                <option value="Average">Average</option>
+                                <option value="Weak">Weak</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skillAI">AI and Machine Learning</label>
+                            <select id="skillAI" name="skill_ai_ml">
+                                <option value="">Select proficiency</option>
+                                <option value="Strong">Strong</option>
+                                <option value="Average">Average</option>
+                                <option value="Weak">Weak</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skillCloud">Cloud Computing</label>
+                            <select id="skillCloud" name="skill_cloud">
+                                <option value="">Select proficiency</option>
+                                <option value="Strong">Strong</option>
+                                <option value="Average">Average</option>
+                                <option value="Weak">Weak</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="subsection-heading">
+                        <h3>Overall Programming Experience</h3>
+                    </div>
+
+                    <div class="radio-options">
+
+                        <label class="radio-card">
+                            <input type="radio"
+                                   name="programming_skill"
+                                   value="beginner"
+                                   required>
+
+                            <span>
+                                <strong>Beginner</strong>
+                                <small>I'm still learning the basics.</small>
+                            </span>
+                        </label>
+
+                        <label class="radio-card">
+                            <input type="radio"
+                                   name="programming_skill"
+                                   value="intermediate">
+
+                            <span>
+                                <strong>Intermediate</strong>
+                                <small>
+                                    I can write programs and build
+                                    simple applications.
+                                </small>
+                            </span>
+                        </label>
+
+                        <label class="radio-card">
+                            <input type="radio"
+                                   name="programming_skill"
+                                   value="advanced">
+
+                            <span>
+                                <strong>Advanced</strong>
+                                <small>
+                                    I'm comfortable building more
+                                    complex applications.
+                                </small>
+                            </span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SECTION 3: PROJECTS -->
+                <div class="form-section">
+
+                    <div class="form-heading">
+                        <span class="form-number">03</span>
+
+                        <div>
+                            <h2>Projects You Have Worked On</h2>
+                            <p>
+                                Tell us about projects you have completed
+                                or are currently developing.
+                            </p>
+                            <div class="form-group">
+    <label for="modelProject">Project Type for Career Prediction</label>
+
+    <select id="modelProject" name="model_project" required>
+        <option value="">Select your project type</option>
+        <option value="Chatbot Development">Chatbot Development</option>
+        <option value="Data Analytics">Data Analytics</option>
+        <option value="E-commerce Website">E-commerce Website</option>
+        <option value="Full-Stack Web App">Full-Stack Web App</option>
+        <option value="Network Security">Network Security</option>
+        <option value="Image Recognition">Image Recognition</option>
+        <option value="SQL Query Optimization">SQL Query Optimization</option>
+        <option value="AWS Deployment">AWS Deployment</option>
+        <option value="Android App">Android App</option>
+        <option value="3D Rendering">3D Rendering</option>
+        <option value="NLP">NLP</option>
+    </select>
+</div>
+                        </div>
+                    </div>
+
+                    <div id="projectsContainer">
+
+                        <div class="project-entry repeatable-entry">
+
+                            <div class="form-group">
+                                <label>Project Title</label>
+
+                                <input
+                                    type="text"
+                                    name="project_title"
+                                    class="project-title"
+                                    placeholder="e.g. Student Management System"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label>Project Category</label>
+
+                                <select name="project_category"
+                                        class="project-category">
+                                    <option value="">Select category</option>
+                                    <option value="software_development">
+                                        Software Development
+                                    </option>
+                                    <option value="web_development">
+                                        Web Development
+                                    </option>
+                                    <option value="networking">Networking</option>
+                                    <option value="cybersecurity">Cybersecurity</option>
+                                    <option value="artificial_intelligence">
+                                        AI and Machine Learning
+                                    </option>
+                                    <option value="database_management">
+                                        Database Management
+                                    </option>
+                                    <option value="mobile_development">
+                                        Mobile Application Development
+                                    </option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Technologies Used</label>
+
+                                <input
+                                    type="text"
+                                    name="project_technologies"
+                                    class="project-technologies"
+                                    placeholder="e.g. Python, MySQL, Flask"
+                                >
+                            </div>
+
+                            <div class="form-fields">
+
+                                <div class="form-group">
+                                    <label>Your Role</label>
+
+                                    <select name="project_role"
+                                            class="project-role">
+                                        <option value="">Select your role</option>
+                                        <option value="frontend_developer">
+                                            Frontend Developer
+                                        </option>
+                                        <option value="backend_developer">
+                                            Backend Developer
+                                        </option>
+                                        <option value="fullstack_developer">
+                                            Full-Stack Developer
+                                        </option>
+                                        <option value="team_member">
+                                            Team Member
+                                        </option>
+                                        <option value="project_lead">
+                                            Project Lead
+                                        </option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Project Status</label>
+
+                                    <select name="project_status"
+                                            class="project-status">
+                                        <option value="">Select status</option>
+                                        <option value="completed">Completed</option>
+                                        <option value="ongoing">Ongoing</option>
+                                    </select>
+                                </div>
+
+                            </div>
+
+                            <div class="form-group">
+                                <label>Project Description</label>
+
+                                <textarea
+                                    name="project_description"
+                                    class="project-description"
+                                    rows="3"
+                                    placeholder="Briefly explain what your project does and what you contributed."
+                                ></textarea>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <button type="button"
+                            class="secondary-button"
+                            id="addProjectButton">
+                        + Add Another Project
+                    </button>
+
+                    <p class="form-note">
+                        You can add multiple projects. You may also
+                        leave this section empty if you have not
+                        worked on a project yet.
+                    </p>
+
+                </div>
+
+
+                <!-- SECTION 4: COMPUTING INTERESTS -->
+                <div class="form-section">
+
+                    <div class="form-heading">
+                        <span class="form-number">04</span>
+
+                        <div>
+                            <h2>Your Computing Interests</h2>
+                            <p>
+                                Select the areas that interest you.
+                                You can select more than one.
+                            </p>
+                            <div class="form-group">
+    <label for="interestedDomain">Primary Interested Domain</label>
+
+    <select id="interestedDomain" name="interested_domain" required>
+        <option value="">Select your primary domain</option>
+        <option value="Artificial Intelligence">Artificial Intelligence</option>
+        <option value="Data Science">Data Science</option>
+        <option value="Software Development">Software Development</option>
+        <option value="Software Engineering">Software Engineering</option>
+        <option value="Web Development">Web Development</option>
+        <option value="Cybersecurity">Cybersecurity</option>
+        <option value="Machine Learning">Machine Learning</option>
+        <option value="Database Management">Database Management</option>
+        <option value="Cloud Computing">Cloud Computing</option>
+        <option value="Mobile App Development">Mobile App Development</option>
+        <option value="Computer Graphics">Computer Graphics</option>
+    </select>
+</div>
+                        </div>
+                    </div>
+
+                    <div class="interest-grid">
+
+                        <label class="interest-card">
+                            <input type="checkbox"
+                                   name="interests"
+                                   value="software_development">
+
+                            <span class="interest-icon">💻</span>
+                            <strong>Software Development</strong>
+                            <small>Building applications and software</small>
+                        </label>
+
+                        <label class="interest-card">
+                            <input type="checkbox"
+                                   name="interests"
+                                   value="networking">
+
+                            <span class="interest-icon">🌐</span>
+                            <strong>Networking</strong>
+                            <small>Computer networks and connectivity</small>
+                        </label>
+
+                        <label class="interest-card">
+                            <input type="checkbox"
+                                   name="interests"
+                                   value="cybersecurity">
+
+                            <span class="interest-icon">🔐</span>
+                            <strong>Cybersecurity</strong>
+                            <small>Digital security and protection</small>
+                        </label>
+
+                        <label class="interest-card">
+                            <input type="checkbox"
+                                   name="interests"
+                                   value="artificial_intelligence">
+
+                            <span class="interest-icon">🤖</span>
+                            <strong>AI & Machine Learning</strong>
+                            <small>Intelligent systems and automation</small>
+                        </label>
+
+                        <label class="interest-card">
+                            <input type="checkbox"
+                                   name="interests"
+                                   value="database_management">
+
+                            <span class="interest-icon">🗄️</span>
+                            <strong>Database Management</strong>
+                            <small>Managing and organizing data</small>
+                        </label>
+
+                        <label class="interest-card">
+                            <input type="checkbox"
+                                   name="interests"
+                                   value="web_development">
+
+                            <span class="interest-icon">⚡</span>
+                            <strong>Web Development</strong>
+                            <small>Creating websites and web systems</small>
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SECTION 5: PREFERRED ACTIVITIES -->
+                <div class="form-section">
+
+                    <div class="form-heading">
+                        <span class="form-number">05</span>
+
+                        <div>
+                            <h2>Your Preferred Activities</h2>
+                            <p>Which activities would you enjoy most?</p>
+                        </div>
+                    </div>
+
+                    <div class="activity-options">
+
+                        <label>
+                            <input type="checkbox"
+                                   name="activities"
+                                   value="building_applications">
+                            Building applications
+                        </label>
+
+                        <label>
+                            <input type="checkbox"
+                                   name="activities"
+                                   value="solving_problems">
+                            Solving technical problems
+                        </label>
+
+                        <label>
+                            <input type="checkbox"
+                                   name="activities"
+                                   value="managing_networks">
+                            Managing computer networks
+                        </label>
+
+                        <label>
+                            <input type="checkbox"
+                                   name="activities"
+                                   value="analyzing_data">
+                            Analyzing data
+                        </label>
+
+                        <label>
+                            <input type="checkbox"
+                                   name="activities"
+                                   value="protecting_systems">
+                            Protecting computer systems
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SECTION 6: CAREER ASPIRATIONS -->
+                <div class="form-section">
+
+                    <div class="form-heading">
+                        <span class="form-number">06</span>
+
+                        <div>
+                            <h2>Your Career Aspirations</h2>
+                            <p>
+                                Which computing careers would you
+                                like to explore?
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="activity-options">
+
+                        <label>
+                            <input type="checkbox"
+                                   name="career_aspirations"
+                                   value="software_developer">
+                            Software Developer
+                        </label>
+
+                        <label>
+                            <input type="checkbox"
+                                   name="career_aspirations"
+                                   value="network_engineer">
+                            Network Engineer
+                        </label>
+
+                        <label>
+                            <input type="checkbox"
+                                   name="career_aspirations"
+                                   value="cybersecurity_analyst">
+                            Cybersecurity Analyst
+                        </label>
+
+                        <label>
+                            <input type="checkbox"
+                                   name="career_aspirations"
+                                   value="data_scientist">
+                            Data Scientist
+                        </label>
+
+                        <label>
+                            <input type="checkbox"
+                                   name="career_aspirations"
+                                   value="ai_engineer">
+                            AI Engineer
+                        </label>
+
+                        <label>
+                            <input type="checkbox"
+                                   name="career_aspirations"
+                                   value="database_administrator">
+                            Database Administrator
+                        </label>
+
+                        <label>
+                            <input type="checkbox"
+                                   name="career_aspirations"
+                                   value="web_developer">
+                            Web Developer
+                        </label>
+
+                        <label>
+                            <input type="checkbox"
+                                   name="career_aspirations"
+                                   value="not_sure">
+                            I'm still exploring my options
+                        </label>
+
+                    </div>
+
+                    <p class="form-note">
+                        Your preferences help us understand your ambitions.
+                        They do not limit the careers TechPath can recommend.
+                    </p>
+
+                </div>
+
+
+                <!-- SUBMIT -->
+
+<!-- SUBMIT -->
+<div class="assessment-submit">
+
+    <p>
+        Your responses will help TechPath generate
+        personalized computing career recommendations.
+    </p>
+
+    <button type="submit" class="primary-button" id="generateButton">
+        Generate My Recommendations →
+    </button>
+
+    <!-- ERROR MESSAGE -->
+    <p id="assessmentError" class="assessment-error" role="alert" hidden></p>
+
+</div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                Tech<span>Path.</span>
+            </a>
+
+            <p>AI-Powered Student Career and Course Advisor</p>
+
+            <p class="copyright">
+                © 2026 TechPath. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    
+<script src="js/api.js"></script>
+<script src="js/assessment.js"></script
+
+</body>
+</html>

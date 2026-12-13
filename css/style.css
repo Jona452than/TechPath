@@ -1,0 +1,1524 @@
+
+/* =====================================
+   1. GLOBAL STYLES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #0b1120;
+    --surface: #111827;
+    --surface-light: #172235;
+    --primary: #22c55e;
+    --primary-dark: #16a34a;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --border: rgba(255, 255, 255, 0.08);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* =====================================
+   2. NAVIGATION BAR
+===================================== */
+
+.navbar {
+    background: rgba(11, 17, 32, 0.95);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(12px);
+}
+
+.nav-content {
+    min-height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary);
+}
+
+.nav-links .nav-button {
+    background: var(--primary);
+    color: #052e16;
+    padding: 11px 22px;
+    border-radius: 7px;
+    font-weight: 700;
+}
+
+.nav-links .nav-button:hover {
+    background: var(--primary-dark);
+    color: white;
+}
+
+
+/* =====================================
+   3. HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 90px 0;
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            rgba(34, 197, 94, 0.09),
+            transparent 35%
+        );
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.hero-label,
+.section-label {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-text h1 {
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.15;
+    margin: 22px 0;
+    letter-spacing: -2px;
+}
+
+.hero-text h1 span,
+.section-heading h2 span,
+.cta-content h2 span {
+    color: var(--primary);
+}
+
+.hero-text > p {
+    max-width: 540px;
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 13px 24px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.primary-button {
+    background: var(--primary);
+    color: #052e16;
+}
+
+.primary-button:hover {
+    background: var(--primary-dark);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.secondary-button {
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+.secondary-button:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.hero-note {
+    margin-top: 28px;
+    color: var(--muted);
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.status-dot,
+.visual-indicator {
+    width: 8px;
+    height: 8px;
+    background: var(--primary);
+    border-radius: 50%;
+}
+
+
+/* =====================================
+   4. HERO VISUAL CARD
+===================================== */
+
+.hero-visual {
+    position: relative;
+}
+
+.visual-card {
+    background: linear-gradient(
+        145deg,
+        #172235,
+        #101827
+    );
+    border: 1px solid rgba(34, 197, 94, 0.2);
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+}
+
+.visual-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.visual-icon {
+    width: 100px;
+    height: 100px;
+    margin: 45px auto 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    border-radius: 25px;
+    color: var(--primary);
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.visual-card h3 {
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.visual-card > p {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    max-width: 300px;
+    margin: auto;
+}
+
+.tech-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 30px 0;
+}
+
+.tech-tags span {
+    background: rgba(34, 197, 94, 0.09);
+    border: 1px solid rgba(34, 197, 94, 0.18);
+    color: #86efac;
+    font-size: 11px;
+    padding: 7px 12px;
+    border-radius: 20px;
+}
+
+.visual-footer {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.visual-footer span:nth-child(even) {
+    color: var(--primary);
+    font-size: 15px;
+}
+
+.floating-badge {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.floating-badge span {
+    color: var(--primary);
+    margin-right: 5px;
+}
+
+
+/* =====================================
+   5. HOW IT WORKS
+===================================== */
+
+.steps-section {
+    padding: 100px 0;
+    background: #0e1626;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.step-card {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 30px;
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.step-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(34, 197, 94, 0.5);
+}
+
+.step-number {
+    color: rgba(34, 197, 94, 0.25);
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.step-icon {
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.step-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.step-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* =====================================
+   6. CALL TO ACTION
+===================================== */
+
+.cta-section {
+    padding: 100px 0;
+    text-align: center;
+    background: radial-gradient(
+        circle at center,
+        rgba(34, 197, 94, 0.08),
+        transparent 65%
+    );
+}
+
+.cta-content {
+    max-width: 700px;
+}
+
+.cta-content h2 {
+    font-size: 38px;
+    line-height: 1.3;
+    margin: 18px 0;
+}
+
+.cta-content p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+
+/* =====================================
+   7. FOOTER
+===================================== */
+
+.footer {
+    border-top: 1px solid var(--border);
+    padding: 35px 0;
+    background: #080d18;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-content p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.copyright {
+    font-size: 11px !important;
+}
+
+
+/* =====================================
+   8. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 65px;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-text > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions,
+    .hero-note {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        max-width: 500px;
+        width: 100%;
+        margin: auto;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .nav-content {
+        min-height: 70px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-links .nav-button {
+        padding: 9px 12px;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2,
+    .cta-content h2 {
+        font-size: 29px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .visual-card {
+        padding: 25px 18px;
+    }
+
+    .floating-badge {
+        right: 0;
+    }
+
+    .visual-footer {
+        font-size: 7px;
+    }
+}
+
+/* =====================================
+   9. ASSESSMENT PAGE
+===================================== */
+
+.assessment-page {
+    padding: 70px 0 100px;
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(34, 197, 94, 0.07),
+            transparent 35%
+        );
+}
+
+.assessment-header {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.assessment-header h1 {
+    font-size: clamp(36px, 5vw, 52px);
+    margin: 18px 0;
+    letter-spacing: -1.5px;
+}
+
+.assessment-header h1 span {
+    color: var(--primary);
+}
+
+.assessment-header p {
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 650px;
+    margin: auto;
+}
+
+
+/* FORM CONTAINER */
+
+.assessment-container {
+    max-width: 950px;
+}
+
+#assessmentForm {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.form-section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 35px;
+}
+
+.form-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.form-number {
+    background: rgba(34, 197, 94, 0.12);
+    color: var(--primary);
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 14px;
+}
+
+.form-heading h2 {
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.form-heading p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* INTEREST CARDS */
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.interest-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.interest-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-4px);
+}
+
+.interest-card:has(input:checked) {
+    border-color: var(--primary);
+    background: rgba(34, 197, 94, 0.09);
+}
+
+.interest-card input {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    accent-color: var(--primary);
+    width: 17px;
+    height: 17px;
+}
+
+.interest-icon {
+    font-size: 29px;
+    margin-bottom: 17px;
+}
+
+.interest-card strong {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.interest-card small {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* RADIO OPTIONS */
+
+.radio-options {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.radio-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.radio-card:has(input:checked) {
+    border-color: var(--primary);
+    background: rgba(34, 197, 94, 0.08);
+}
+
+.radio-card input {
+    accent-color: var(--primary);
+    width: 18px;
+    height: 18px;
+}
+
+.radio-card span {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.radio-card strong {
+    font-size: 14px;
+}
+
+.radio-card small {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+
+/* ACTIVITY OPTIONS */
+
+.activity-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.activity-options label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--surface-light);
+    padding: 17px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    color: var(--text);
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.activity-options label:hover {
+    border-color: var(--primary);
+}
+
+.activity-options input {
+    width: 17px;
+    height: 17px;
+    accent-color: var(--primary);
+}
+
+
+/* SUBMIT AREA */
+
+.assessment-submit {
+    text-align: center;
+    padding: 25px 0;
+}
+
+.assessment-submit p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.assessment-submit button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+
+/* ASSESSMENT RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .assessment-page {
+        padding: 55px 0 75px;
+    }
+
+    .interest-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .form-section {
+        padding: 25px 20px;
+    }
+
+    .activity-options {
+        grid-template-columns: 1fr;
+    }
+
+    .form-heading h2 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .assessment-header h1 {
+        font-size: 34px;
+    }
+
+    .form-heading {
+        gap: 12px;
+    }
+
+    .form-section {
+        padding: 22px 16px;
+    }
+}
+
+/* =====================================
+   10. RESULTS PAGE
+===================================== */
+
+.results-page {
+    padding: 70px 0 90px;
+}
+
+.results-header {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.results-header h1 {
+    font-size: clamp(36px, 5vw, 52px);
+    margin: 18px 0;
+    letter-spacing: -1.5px;
+}
+
+.results-header h1 span {
+    color: var(--primary);
+}
+
+.results-header p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+
+/* RECOMMENDATION CARD */
+
+.recommendation-container {
+    max-width: 950px;
+}
+
+.recommendation-card {
+    background: linear-gradient(135deg, #172b35, #111827);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    border-radius: 17px;
+    padding: 35px;
+}
+
+.recommendation-top,
+.recommendation-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.recommendation-label {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.ai-indicator {
+    color: #86efac;
+    background: rgba(34, 197, 94, 0.1);
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.recommendation-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 40px 0;
+}
+
+.recommendation-icon {
+    width: 90px;
+    height: 90px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(34, 197, 94, 0.12);
+    border: 1px solid rgba(34, 197, 94, 0.25);
+    border-radius: 18px;
+    font-size: 38px;
+}
+
+.recommendation-content h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.recommendation-content p {
+    color: var(--muted);
+    font-size: 13px;
+    max-width: 600px;
+}
+
+.recommendation-footer {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.recommendation-footer strong {
+    color: var(--primary);
+}
+
+
+/* RESULTS SECTIONS */
+
+.results-section {
+    padding-top: 90px;
+}
+
+.results-section-heading {
+    margin-bottom: 30px;
+}
+
+.results-section-heading h2 {
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.results-section-heading p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* EXPLANATION */
+
+.explanation-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 28px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+.explanation-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(34, 197, 94, 0.12);
+    color: var(--primary);
+    border-radius: 10px;
+    font-size: 22px;
+}
+
+.explanation-card h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.explanation-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* CAREER GRID */
+
+.career-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.career-card {
+    padding: 25px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.career-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+}
+
+.career-card span {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.career-card h3 {
+    font-size: 16px;
+    margin: 18px 0 10px;
+}
+
+.career-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+
+/* PROJECT CTA */
+
+.project-cta {
+    margin-top: 90px;
+    padding: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: linear-gradient(120deg, #172b35, #111827);
+    border: 1px solid rgba(34, 197, 94, 0.2);
+    border-radius: 17px;
+}
+
+.project-cta-content {
+    max-width: 650px;
+}
+
+.project-cta h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.project-cta h2 span {
+    color: var(--primary);
+}
+
+.project-cta p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.project-cta-icon {
+    font-size: 85px;
+    font-weight: 800;
+    color: var(--primary);
+    opacity: 0.8;
+}
+
+.back-link {
+    padding-top: 35px;
+}
+
+.back-link a {
+    color: var(--primary);
+    font-size: 13px;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+
+/* RESULTS RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .recommendation-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .career-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-cta {
+        padding: 30px 22px;
+    }
+
+    .project-cta-icon {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .recommendation-card {
+        padding: 23px 18px;
+    }
+
+    .recommendation-content h2 {
+        font-size: 22px;
+    }
+
+    .results-section-heading h2 {
+        font-size: 23px;
+    }
+
+    .project-cta h2 {
+        font-size: 25px;
+    }
+}
+
+/* 11. PROJECTS PAGE */
+
+.projects-page {
+    min-height: 100vh;
+}
+
+.projects-header {
+    padding: 90px 0 55px;
+    text-align: center;
+}
+
+.projects-header h1 {
+    font-size: 2.8rem;
+    margin: 18px 0;
+}
+
+.projects-header p {
+    color: var(--muted);
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.section-tag {
+    color: var(--primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.projects-section {
+    padding: 30px 0 90px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+}
+
+.project-icon {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.project-category {
+    color: var(--primary);
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.project-card h3 {
+    font-size: 1.2rem;
+    margin: 14px 0;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tech span {
+    background: var(--surface-light);
+    color: var(--text);
+    padding: 7px 11px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+}
+
+@media (max-width: 900px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .projects-header h1 {
+        font-size: 2rem;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 22px;
+    }
+}
+
+
+/* =====================================
+   UPGRADED ASSESSMENT FORM STYLING
+===================================== */
+
+.form-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    color: #e2e8f0;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    background: #111827;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #22c55e;
+}
+
+.subsection-heading {
+    color: #22c55e;
+    margin: 20px 0;
+}
+
+.repeatable-entry {
+    padding: 20px;
+    margin-bottom: 20px;
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+.project-entry,
+.unit-entry {
+    display: block;
+    width: 100%;
+}
+
+.secondary-button,
+.remove-entry {
+    padding: 10px 16px;
+    margin-top: 10px;
+    background: transparent;
+    color: #22c55e;
+    border: 1px solid #22c55e;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.secondary-button:hover,
+.remove-entry:hover {
+    background: #22c55e;
+    color: #0b1120;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-note {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    .form-fields,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.project-cta-text {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.cta-icon {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #22c55e;
+    background: rgba(34, 197, 94, 0.12);
+    border-radius: 16px;
+}
+
+/* =====================================
+   TECHPATH RESULTS DASHBOARD UPGRADE
+===================================== */
+
+.profile-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+.profile-card:hover {
+    border-color: rgba(34, 197, 94, 0.4);
+    transform: translateY(-4px);
+}
+
+.profile-card h3 {
+    font-size: 17px;
+    margin-bottom: 20px;
+    color: var(--primary);
+}
+
+.profile-card h4 {
+    margin: 18px 0 10px;
+    font-size: 14px;
+}
+
+.profile-card p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.profile-card p strong {
+    color: var(--text);
+}
+
+.project-summary {
+    padding: 15px;
+    margin-top: 15px;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.project-summary h4 {
+    color: var(--text);
+    margin: 0 0 12px;
+}
+
+.project-summary p {
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .profile-card {
+        padding: 20px;
+    }
+}
+
+
+/* =====================================
+   TECHPATH FOOTER
+===================================== */
+
+.footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 28px 0;
+    margin-top: 70px;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.footer p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.footer p:hover {
+    color: var(--text);
+    transition: 0.3s ease;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .footer {
+        padding: 22px 15px;
+        margin-top: 45px;
+    }
+
+    .footer p {
+        font-size: 12px;
+    }
+}
+
+
+/* =====================================
+   TECHPATH FOOTER
+===================================== */
+
+.footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 20px 0;
+    margin-top: auto;
+    width: 100%;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.footer p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Keep footer at the bottom */
+body.results-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body.results-page main {
+    flex: 1;
+}
+
+@media (max-width: 600px) {
+    .footer {
+        padding: 18px 15px;
+    }
+}
+
+/* ASSESSMENT ERROR MESSAGE */
+.assessment-error {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.08);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.assessment-error[hidden] {
+    display: none;
+}
